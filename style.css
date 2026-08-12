@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #1a1a2e;
+    color: white;
+    margin: 0;
+}
+
+.container {
+    background-color: #16213e;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+#senha-gerada {
+    background-color: #0f3460;
+    padding: 15px;
+    margin: 20px 0;
+    font-size: 24px;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+button {
+    background-color: #e94560;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #d13d56;
+}
